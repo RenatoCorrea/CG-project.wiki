@@ -1,7 +1,7 @@
 ## Bibliotecas
 Para esta projeto, foram utilizadas as seguintes bibliotecas:
 * [jQuery](https://jquery.com/): utilizada para simplificar a programação JavaScript
-* [three.js](https://threejs.org/): utilizada para facilitar a criação e manipulação de objetos 3D, assim como a criação de formas geométricas, iluminação e câmera
+* [three.js](https://threejs.org/): utilizada para simplifcar o WebGL, facilitando a criação e manipulação de objetos 3D, assim como a criação de formas geométricas, iluminação e câmera
 
 ## Modelos e textura
 _Obs.: Provavelmente o modelo Stormtrooper será substituído por outro, para permitir o movimento articulado_
