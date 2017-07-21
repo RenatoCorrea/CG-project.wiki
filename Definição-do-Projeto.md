@@ -4,7 +4,7 @@ O objetivo deste projeto é representar uma cena interativa referenciando o univ
 A cena final será um planeta. No solo deste planeta, haverá um soldado Stormtrooper correndo e um droid BB-8 de movimento controlado pelo usuário. No céu do planeta, voará uma nave de modelo ARC-170. Por fim, no espaço, orbitando ao redor do planeta, haverá outro planeta e um sol.
 
 ## Câmeras
-A cena poderá ser vista por uma câmera que pode ser controlada pelo usuário através do mouse, uma câmera em primeira pessoa na nave ARC-170 e uma câmera em terceira pessoa no droid BB-8.
+A cena poderá ser vista por uma câmera que pode ser controlada pelo usuário através do mouse, uma câmera girando ao redor de uma posição fixa, uma câmera em primeira pessoa na nave ARC-170 e uma câmera em terceira pessoa no droid BB-8.
 
 ## Iluminação
 A principal fonte de iluminação da cena será o sol, além de uma luz ambiente geral (utilizada apenas para que não fique tudo escuro do lado onde o sol não estará iluminando).
