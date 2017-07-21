@@ -1,5 +1,4 @@
-## Controles
-O projeto permite que o usuário interaja de certas maneiras com a cena
+O projeto permite que o usuário interaja de certas maneiras com a cena:
 
 ## Câmeras
 Existem 4 câmeras na cena, que podem ser alternadas com as seguintes teclas:
