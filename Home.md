@@ -1,5 +1,3 @@
-_Obs.: este projeto ainda não encontra-se finalizado e tanto seu código quanto sua wiki podem sofrer alterações_
-
 Projeto feito pelos alunos **Pedro Reis Pires (620068)** e **Renato Vinícius Melaré Corrêa (620211)** para a disciplina de **Computação Gráfica**, do curso de Ciência da Computação da UFSCar Sorocaba.
 
 As páginas da _wiki_ deste projeto estão organizada da seguinte maneira:
