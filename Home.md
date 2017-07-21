@@ -1,4 +1,4 @@
-_Há muito tempo, numa galáxia muito, muito distante... _
+### Há muito tempo, numa galáxia muito, muito distante...
 os alunos **Pedro Reis Pires (620068)** e **Renato Vinícius Melaré Corrêa (620211)** realizaram um projeto para a disciplina de **Computação Gráfica**, do curso de Ciência da Computação da UFSCar Sorocaba.
 
 As páginas da _wiki_ deste projeto estão organizadas da seguinte maneira:
