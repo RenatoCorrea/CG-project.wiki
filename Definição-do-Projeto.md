@@ -21,5 +21,8 @@ Para obedecer ao que foi requisitado no projeto, teremos as seguintes caracterí
 * *Interação*: As câmeras poderão ser alternadas, e uma das câmeras, assim como o BB-8, poderão ser controlados pelo usuário
 * *Objeto articulado*: O Stormtrooper realizará um movimento de corrida
 
+## Requisitos extras
+* *Detecção de colisão*: é detectada a colisão entre o BB-8 e o Stormtrooper.
+
 ## Projetos futuros
-Futuramente, para estudos e aprimoramento, os alunos possuem a intenção de adicionar mais características para a cena. Algumas das já pensadas são: uma tropa de soldados Stormtrooper, ao invés de apenas um; Outro objetos fixos ao redor do planeta; Detecção de colisão para estes objetos;
+Futuramente, para estudos e aprimoramento, os alunos possuem a intenção de adicionar mais características para a cena. Algumas das já pensadas são: uma tropa de soldados Stormtrooper, ao invés de apenas um; Outros objetos fixos ao redor do planeta;
