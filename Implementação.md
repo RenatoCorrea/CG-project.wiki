@@ -22,10 +22,10 @@ Com isso, a nave voará ao redor do planeta, fazendo movimentos repetidos em for
 
 ## Câmeras
 Todas as câmeras foram criadas utilizando o construtor `PerspectiveCamera`, cada uma possui uma característica específica:
-* `cameraDefault`: foi associado uma série de controles, provindas do código externo `TrackballControls.js`.
-* `cameraRotate`: dentro da função `animate()` é criado uma matriz de rotação, que é aplicada à câmera.
-* `cameraArc`: tanto sua posição quanto sua orientação são atualizadas de acordo com a posição e orientação da nave Arc170.
-* `cameraBB8`: é associada a um _container_ localizado na origem da cena, de forma que a rotação da câmera circunde o planeta.
+* **cameraDefault**: foi associado uma série de controles, provindas do código externo `TrackballControls.js`.
+* **cameraRotate**: dentro da função `animate()` é criado uma matriz de rotação, que é aplicada à câmera.
+* **cameraArc**: tanto sua posição quanto sua orientação são atualizadas de acordo com a posição e orientação da nave Arc170.
+* **cameraBB8**: é associada a um `container` localizado na origem da cena, de forma que a rotação da câmera circunde o planeta.
 
 ## Leitura dos Modelos
 A leitura dos modelos ocorre em duas etapas distintas de acordo com a extensão do modelo. 
@@ -36,14 +36,27 @@ Na segunda etapa, na função `loadJsons()`, é usado a função `JSONLoader()` 
 
 Todos os modelos são então adicionados em um `array` mapeado, utilizando o nome do modelo como índice, para permitir o acesso individual na renderização.
 
-## =================
 ## Animação do Stormtrooper
 Para a animação do Stormtrooper, o modelo `.obj` (que pode ser baixado através do link na seção _Referências Externas_) foi importado para o programa _Blender_. 
 
 Dentro do programa, construiu-se um esqueleto que foi associado à malha de forma automática, utilizando depois a ferramenta de _weight paint_ para ajustar a influência que cada osso exerceria no modelo.
 
-Depois, utilizando a técnica de _key frame_, foram criadas duas poses para o modelo e os _frames_ intermediários foram gerados através de interpolação.
+Depois, utilizando a técnica de `key frame`, foram criadas duas poses para o modelo e os _frames_ intermediários foram gerados através de interpolação.
 
 Finalmente, utilizando o exporter de _three.js_ para _Blender_ (presente nas _Referências Externas_), o arquivo foi salvo como `.json`, contendo os vértices para cada um dos 40 frames da animação.
 
 Para executar a animação dentro do _WebGL_, a cada iteração da renderização, os vértices do Stormtrooper são atualizados com os vértices seguintes na animação e a propriedade `verticesNeedUpdate` é definida como `true`, para que o renderer reconstrua os vértices. 
+
+## Trajetória da nave Arc170
+A trajetória da nave segue o caminho definido pelas curvas de Bézier. Todas as curvas se encontram dentro do vetor `curves`, já na ordem correta, uma variável `curve_index` define qual a curva atual e outra `curve_counter` define o ponto da curva.
+
+A cada iteração da renderização, é salvo o valor `t` que corresponde a um ponto na curva e a posição da nave é atualizada dada esse ponto `t`. 
+
+Para que a nave fique sempre com a parte inferior voltada para o planeta, dependendo da curva em que se encontra, sua propriedade `up` é atualizada.
+
+Por fim, é alterado a propriedade `lookAt` da nave para que a frente dela esteja sempre virada para o ponto seguinte à curva.
+
+## Movimentação BB-8 e Stormtrooper
+Para cada um dos modelos foi criado um `Object3D` (respectivamente, `containerBB8` e `containerStormtrooper`), localizado no centro da cena.
+
+Os modelos foram então associados a estes objetos, de forma que qualquer alteração nos pais (_containers_) também alteraria os filhos (modelos). Assim, basta rotacionar os _containers_ para que os modelos girem ao redor do planeta, sem sair do chão e mantendo a orientação correta.
