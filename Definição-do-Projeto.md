@@ -18,7 +18,7 @@ Para obedecer ao que foi requisitado no projeto, teremos as seguintes caracterí
 * *Texturas*: os `.obj` possuirão a textura já existente para o modelo. O planeta possuirá textura própria.
 * *Shaders*: O sol possuirá shaders próprios.
 * *Câmeras*: Câmera em primeira pessoa para o modelo ARC-170 e terceira pessoa para o modelo BB-8, além de uma câmera controlada pelo usuário e uma câmera orbitando o planeta.
-* *Interação*: As câmera poderão ser alternadas através das teclas `1`, `2`, `3` e `4` e o movimento do BB-8 será controlado através das teclas `W`, `A`, `S` e `D` para movimentação e `Q` e `E` para rotacionar o modelo
+* *Interação*: As câmeras poderão ser alternadas, e uma das câmeras, assim como o BB-8, poderão ser controlados pelo usuário
 * *Objeto articulado*: O Stormtrooper realizará um movimento de corrida
 
 ## Projetos futuros
