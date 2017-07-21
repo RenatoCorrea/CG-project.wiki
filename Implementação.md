@@ -1,3 +1,3 @@
 ## Introdução
-    O código é implementado em 3 funções principais: init, loadObjs e render além de outras funções auxiliares.
+O código é implementado em 3 funções principais: init, loadObjs e render além de outras funções auxiliares.
 A função init() é responsável por criar a cena, as câmeras, luzes, os objetos geométricos e definir as curvas de bezier. Essa função é responsável por inicializar a cena e todo seu conteúdo, com exceção dos objetos carregador externamente, isso foi encarregado à função loadObjs. A loadObjs recupera de um arquivo .xml o nome e caminho dos arquivos .obj assim como suas respectivas propriedades, como posição inicial e escala, para então carrega-los na memória e popular um MAP objs[] que tem como índice o nome do arquivo .obj e como conteúdo o objeto carregado na memória. Por fim a função render se responsabiliza por todas as transformações e movimentos que ocorrem na cena.
