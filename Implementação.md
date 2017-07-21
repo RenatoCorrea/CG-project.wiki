@@ -13,8 +13,11 @@ Abaixo será explicado melhor certas partes interessantes do código:
 ## Curvas de Bézier
 A trajetória da nave foi definida usando-se união de curvas de Bézier.
 Inicialmente são definidos dois pontos de interesse, P[0], que contém 2/3 do raio do planeta, e P[1], que contém o raio do planeta somado a uma constante. 
+
 Com estes pontos, é possível criar 16 pontos de controles, simétricos e circundando o planeta. Cada ponto terá um valor (x,y,z) utilizando os pontos de interesse supracitados. 
+
 Por fim, com os pontos de controle, são criados 8 fechos convexos ao redor do planeta, com os pontos iniciais e finais se interligando. A criação das curvas é feita através do construtor `CubicBezierCurve3()`.
+
 Com isso, a nave voará ao redor do planeta, fazendo movimentos repetidos em formato de uma função cúbica devido à ordem que os pontos foram posicionados. 
 
 ## Câmeras
@@ -36,7 +39,11 @@ Todos os modelos são então adicionados em um `array` mapeado, utilizando o nom
 ## =================
 ## Animação do Stormtrooper
 Para a animação do Stormtrooper, o modelo `.obj` (que pode ser baixado através do link na seção _Referências Externas_) foi importado para o programa _Blender_. 
+
 Dentro do programa, construiu-se um esqueleto que foi associado à malha de forma automática, utilizando depois a ferramenta de _weight paint_ para ajustar a influência que cada osso exerceria no modelo.
+
 Depois, utilizando a técnica de _key frame_, foram criadas duas poses para o modelo e os _frames_ intermediários foram gerados através de interpolação.
+
 Finalmente, utilizando o exporter de _three.js_ para _Blender_ (presente nas _Referências Externas_), o arquivo foi salvo como `.json`, contendo os vértices para cada um dos 40 frames da animação.
+
 Para executar a animação dentro do _WebGL_, a cada iteração da renderização, os vértices do Stormtrooper são atualizados com os vértices seguintes na animação e a propriedade `verticesNeedUpdate` é definida como `true`, para que o renderer reconstrua os vértices. 
