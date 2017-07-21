@@ -60,3 +60,8 @@ Por fim, é alterado a propriedade `lookAt` da nave para que a frente dela estej
 Para cada um dos modelos foi criado um `Object3D` (respectivamente, `containerBB8` e `containerStormtrooper`), localizado no centro da cena.
 
 Os modelos foram então associados a estes objetos, de forma que qualquer alteração nos pais (_containers_) também alteraria os filhos (modelos). Assim, basta rotacionar os _containers_ para que os modelos girem ao redor do planeta, sem sair do chão e mantendo a orientação correta.
+
+## Detecção de Colisão
+Através do construtor `Box3()`, foi construída uma _hit box_ para os modelos do Stormtrooper e do BB-8.
+
+Usando a função `intersectsBox()` é possível verificar se houve a colisão, e, caso tenha ocorrido, os _containers_ dos objetos são reposicionados para o lado, de forma que cada modelo ande um pouco para o lado e siga seu caminho.
