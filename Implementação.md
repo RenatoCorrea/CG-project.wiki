@@ -8,7 +8,7 @@ O código é implementado em 4 funções principais:
 Abaixo será explicado melhor certas partes interessantes do código:
 
 ## Shader para o Sol
-`Escreve umas paradas aqui sei lá`
+O shader usado no sol usa duas imagens para dar o aspecto geral do resultado final alcançado. Uma delas serve como base para sua textura definindo o aspecto geral do sol, como sua cor, enquanto a outra é utilizada pelos cálculos no vertex e fragment shader, utilizando técnicas de blend e adição de ruido para definir o shader final.
 
 ## Curvas de Bézier
 A trajetória da nave foi definida usando-se união de curvas de Bézier.
