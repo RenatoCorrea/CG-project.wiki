@@ -8,4 +8,4 @@ _Obs.: Provavelmente o modelo Stormtrooper será substituído por outro, para pe
 * [Stormtrooper](https://free3d.com/3d-model/puo-4041-7174.html)
 * [BB-8](https://free3d.com/3d-model/bb8-35865.html)
 * [ARC-170](https://free3d.com/3d-model/arc-170-23714.html)
-* [Planeta](https://free3d.com/3d-model/planet-naboo-85714.html)
+* [Planeta](https://free3d.com/3d-model/alien-plantet-1-lybathan-13394.html)
